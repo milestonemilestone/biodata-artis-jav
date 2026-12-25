@@ -1,323 +1,52 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>BIODATA ARTIS JAV - 50 Profil Artis</title>
-<meta name="description" content="Katalog 50 profil publik artis JAV, nama panggung, biodata, negara asal, tanggal lahir dan perjalanan karier.">
+<meta name="description" content="Katalog profil publik artis Jepang, biodata singkat, tanggal lahir, dan perjalanan karier.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://milestonemilestone.github.io/biodata-artis-jav/">
-
 <style>
-* { box-sizing: border-box; }
-
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #10091c;
-    color: white;
-}
-
-header {
-    background: linear-gradient(135deg, #351052, #160b27);
-    padding: 35px 15px;
-    text-align: center;
-    border-bottom: 2px solid #a855f7;
-}
-
-header h1 {
-    color: #e9c5ff;
-    margin: 0 0 12px;
-    font-size: 30px;
-}
-
-header p { color: #d8c5e8; margin: 0; }
-
-.container {
-    max-width: 1150px;
-    margin: auto;
-    padding: 22px 15px;
-}
-
-.search-box {
-    width: 100%;
-    padding: 15px;
-    border-radius: 10px;
-    border: 1px solid #8b5cf6;
-    background: #211332;
-    color: white;
-    font-size: 16px;
-    margin-bottom: 20px;
-    outline: none;
-}
-
-.search-box:focus { border-color: #d8b4fe; }
-
-.info { color: #cbb8dc; margin-bottom: 20px; }
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
-    gap: 18px;
-}
-
-.card {
-    background: #211332;
-    border: 1px solid #49305e;
-    border-radius: 12px;
-    overflow: hidden;
-    transition: 0.2s;
-}
-
-.card:hover {
-    transform: translateY(-4px);
-    border-color: #c084fc;
-}
-
-.photo {
-    height: 190px;
-    background: #30203f;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #c9a8e8;
-    font-size: 15px;
-    text-align: center;
-    padding: 10px;
-    overflow: hidden;
-}
-
-.photo img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.card-content { padding: 14px; }
-
-.card h2 {
-    color: #e9c5ff;
-    font-size: 18px;
-    margin: 0 0 12px;
-}
-
-.card p {
-    color: #d2c5df;
-    font-size: 13px;
-    margin: 7px 0;
-    line-height: 1.5;
-}
-
-.status {
-    display: inline-block;
-    background: #43245e;
-    color: #e9c5ff;
-    padding: 5px 9px;
-    border-radius: 5px;
-    font-size: 11px;
-    margin-top: 8px;
-}
-
-.empty {
-    text-align: center;
-    color: #d2c5df;
-    padding: 30px;
-    display: none;
-}
-
-footer {
-    text-align: center;
-    padding: 25px 15px;
-    color: #aa96bd;
-    border-top: 1px solid #49305e;
-    margin-top: 40px;
-    font-size: 13px;
-}
-
-@media(max-width: 500px) {
-    header h1 { font-size: 23px; }
-
-    .grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-    }
-
-    .photo { height: 145px; }
-    .card h2 { font-size: 15px; }
-}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#100b1b;color:#f6efff}
+header{padding:34px 18px;text-align:center;background:linear-gradient(135deg,#321052,#7025a4)}
+h1{margin:0 0 10px;font-size:clamp(25px,5vw,38px)}header p{margin:0;color:#e5d3f5}
+main{max-width:1200px;margin:25px auto;padding:0 16px}
+#search{width:100%;padding:14px 16px;border-radius:12px;border:1px solid #65427e;background:#21152d;color:white;font-size:16px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:17px}
+.card{background:#21152d;border:1px solid #49305e;border-radius:15px;padding:18px;box-shadow:0 5px 18px #0004}
+.number{font-size:12px;color:#bda9ca;margin-bottom:8px}.card h2{font-size:20px;margin:0 0 14px;color:#e6baff}
+.card p{font-size:14px;line-height:1.6;margin:8px 0;color:#e8dff0}.key{color:#cba6e8;font-weight:bold}
+footer{text-align:center;padding:28px;color:#bda9ca;font-size:12px}
 </style>
 </head>
-
 <body>
-
-<header>
-    <h1>BIODATA ARTIS JAV</h1>
-    <p>Katalog profil publik dan informasi karier artis</p>
-</header>
-
-<main class="container">
-
-    <input
-        type="text"
-        id="search"
-        class="search-box"
-        placeholder="Cari nama artis..."
-        aria-label="Cari nama artis"
-    >
-
-    <p class="info">
-        Jumlah profil: <strong id="total">50</strong>
-    </p>
-
-    <section class="grid" id="artistList"></section>
-
-    <div class="empty" id="empty">
-        Artis tidak ditemukan.
-    </div>
-
+<header><h1>BIODATA ARTIS JAV</h1><p>Katalog 50 profil publik artis Jepang</p></header>
+<main>
+<input id="search" type="search" placeholder="Cari nama artis..." aria-label="Cari nama artis">
+<div id="grid" class="grid"></div>
 </main>
-
-<footer>
-    © 2026 BIODATA ARTIS JAV
-    <br><br>
-    Informasi disajikan untuk tujuan katalog dan referensi publik.
-</footer>
-
+<footer>Catatan: sebagian data biografi masih perlu verifikasi. Nama yang ambigu atau berulang ditandai agar dapat diperbaiki.</footer>
 <script>
-const artists = [
-    "Yua Mikami",
-    "Akiho Yoshizawa",
-    "Sora Aoi",
-    "Maria Ozawa",
-    "Rola Misaki",
-    "Anri Okita",
-    "Kirara Asuka",
-    "Yui Hatano",
-    "Saori Hara",
-    "Minami Aizawa",
-    "Eimi Fukada",
-    "Momo Sakura",
-    "Mao Hamasaki",
-    "RION",
-    "Tsukasa Aoi",
-    "Kana Momonogi",
-    "Yua Amatsuka",
-    "Mikami Yua",
-    "Miyu Sato",
-    "Shoko Takahashi",
-    "Rara Anzai",
-    "Rika Hoshimi",
-    "Mion Sonoda",
-    "Ai Uehara",
-    "Tsubasa Amami",
-    "Hitomi Tanaka",
-    "Rui Kiriyama",
-    "Mao Kurata",
-    "Akari Asagiri",
-    "Maki Hojo",
-    "Mirei Yokoyama",
-    "Nana Ninomiya",
-    "Rin Hachimitsu",
-    "Hibiki Otsuki",
-    "Mei Washio",
-    "Nozomi Arimura",
-    "Yume Nishimiya",
-    "Remu Suzumori",
-    "Mika Tan",
-    "Aika Yamagishi",
-    "Rin Azuma",
-    "Mao Ichimichi",
-    "Shizuka Ishikawa",
-    "Natsuki Ozawa",
-    "Miyu Uehara",
-    "Rina Ishihara",
-    "Yuki Tsukamoto",
-    "Haruka Aizawa",
-    "Miku Ohashi",
-    "Momo Imai"
-];
-
-const artistList = document.getElementById("artistList");
-const search = document.getElementById("search");
-const empty = document.getElementById("empty");
-const total = document.getElementById("total");
-
-function renderArtists(list) {
-    artistList.innerHTML = "";
-
-    list.forEach((name, index) => {
-        const card = document.createElement("article");
-        card.className = "card";
-
-        const photo = document.createElement("div");
-        photo.className = "photo";
-
-        if (name === "Yua Mikami") {
-            const img = document.createElement("img");
-            img.src = "yua%20mikami.jpg";
-            img.alt = "Foto Yua Mikami";
-            img.onerror = function() {
-                photo.textContent = "Foto gagal dimuat";
-            };
-            photo.appendChild(img);
-        } else {
-            photo.textContent = "Foto belum ditambahkan";
-        }
-
-        const content = document.createElement("div");
-        content.className = "card-content";
-
-        const title = document.createElement("h2");
-        title.textContent = name;
-
-        const details = document.createElement("div");
-
-        const fields = [
-            ["Nama panggung", name],
-            ["Nama asli", "Belum diverifikasi"],
-            ["Tanggal lahir", "Belum tersedia"],
-            ["Negara", "Jepang"],
-            ["Tahun debut", "Belum diverifikasi"]
-        ];
-
-        fields.forEach(([label, value]) => {
-            const p = document.createElement("p");
-            p.textContent = label + ": " + value;
-            details.appendChild(p);
-        });
-
-        const status = document.createElement("span");
-        status.className = "status";
-        status.textContent = "Profil " + (artists.indexOf(name) + 1);
-
-        content.appendChild(title);
-        content.appendChild(details);
-        content.appendChild(status);
-
-        card.appendChild(photo);
-        card.appendChild(content);
-
-        artistList.appendChild(card);
-    });
-
-    total.textContent = list.length;
-    empty.style.display = list.length === 0 ? "block" : "none";
+const artists = [{"name": "Yua Mikami", "birth": "16 Agustus 1993", "debut": "2015", "bio": "Mantan pemeran film dewasa Jepang dan entertainer; mengumumkan pensiun dari industri film dewasa pada 2023."}, {"name": "Akiho Yoshizawa", "birth": "3 Maret 1984", "debut": "2003", "bio": "Pemeran film dewasa Jepang yang dikenal luas sejak awal 2000-an."}, {"name": "Sora Aoi", "birth": "11 November 1983", "debut": "2002", "bio": "Aktris dan entertainer Jepang yang dikenal melalui film, televisi, dan aktivitas internasional."}, {"name": "Maria Ozawa", "birth": "8 Januari 1986", "debut": "2005", "bio": "Aktris Jepang yang juga dikenal dengan nama Miyabi."}, {"name": "Rola Misaki", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Model dan entertainer Jepang yang dikenal dengan nama panggung Rola Misaki."}, {"name": "Anri Okita", "birth": "28 Oktober 1986", "debut": "2007", "bio": "Aktris dan model gravure Jepang."}, {"name": "Kirara Asuka", "birth": "2 Oktober 1988", "debut": "2007", "bio": "Pemeran film dewasa Jepang yang aktif sejak akhir 2000-an."}, {"name": "Yui Hatano", "birth": "24 Mei 1988", "debut": "2008", "bio": "Pemeran film dewasa dan entertainer Jepang."}, {"name": "Saori Hara", "birth": "1 Januari 1988", "debut": "2009", "bio": "Aktris Jepang yang juga dikenal dengan nama Mai Nanami."}, {"name": "Minami Aizawa", "birth": "14 Juni 1996", "debut": "2017", "bio": "Pemeran film dewasa Jepang."}, {"name": "Eimi Fukada", "birth": "18 Maret 1998", "debut": "2017", "bio": "Pemeran film dewasa dan kreator konten Jepang."}, {"name": "Momo Sakura", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung yang tercantum dalam daftar; detail biografi perlu dicocokkan."}, {"name": "Mao Hamasaki", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Pemeran film dewasa Jepang."}, {"name": "RION", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; perlu dipastikan identitas dan ejaan profil yang dimaksud."}, {"name": "Tsukasa Aoi", "birth": "14 Agustus 1990", "debut": "2010", "bio": "Pemeran film dewasa dan entertainer Jepang."}, {"name": "Kana Momonogi", "birth": "7 Desember 1996", "debut": "2015", "bio": "Pemeran film dewasa dan anggota grup idol Ebisu Muscats."}, {"name": "Yua Amatsuka", "birth": "8 Agustus 1995", "debut": "2014", "bio": "Pemeran film dewasa Jepang."}, {"name": "Mikami Yua", "birth": "16 Agustus 1993", "debut": "2015", "bio": "Nama yang sama dengan Yua Mikami; entri ini merupakan duplikat dan sebaiknya digabung."}, {"name": "Miyu Sato", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama cukup umum; identitas artis yang dimaksud perlu dipastikan."}, {"name": "Shoko Takahashi", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Pemeran film dewasa Jepang."}, {"name": "Rara Anzai", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Rika Hoshimi", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Mion Sonoda", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Pemeran film dewasa Jepang."}, {"name": "Ai Uehara", "birth": "12 November 1992", "debut": "2011", "bio": "Mantan pemeran film dewasa Jepang."}, {"name": "Tsubasa Amami", "birth": "8 Maret 1988", "debut": "2009", "bio": "Pemeran film dewasa Jepang."}, {"name": "Hitomi Tanaka", "birth": "18 Juli 1986", "debut": "2007", "bio": "Pemeran film dewasa dan model gravure Jepang."}, {"name": "Rui Kiriyama", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Mao Kurata", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Akari Asagiri", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Maki Hojo", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Mirei Yokoyama", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Nana Ninomiya", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Rin Hachimitsu", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Hibiki Otsuki", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Pemeran film dewasa Jepang."}, {"name": "Mei Washio", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Nozomi Arimura", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Yume Nishimiya", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Remu Suzumori", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Pemeran film dewasa Jepang."}, {"name": "Mika Tan", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; identitas dan detail karier perlu diverifikasi."}, {"name": "Aika Yamagishi", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Pemeran film dewasa Jepang."}, {"name": "Rin Azuma", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Mao Ichimichi", "birth": "1 Februari 1992", "debut": "2010", "bio": "Aktris, pengisi suara, dan penyanyi Jepang; dikenal juga sebagai M・A・O. Bukan profil artis JAV."}, {"name": "Shizuka Ishikawa", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama cukup umum; identitas artis yang dimaksud perlu dipastikan."}, {"name": "Natsuki Ozawa", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Aktris dan entertainer Jepang; detail karier perlu dicocokkan."}, {"name": "Miyu Uehara", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama cukup umum; identitas artis yang dimaksud perlu dipastikan."}, {"name": "Rina Ishihara", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung/nama publik yang perlu diverifikasi lebih lanjut."}, {"name": "Yuki Tsukamoto", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama cukup umum; identitas artis yang dimaksud perlu dipastikan."}, {"name": "Haruka Aizawa", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Miku Ohashi", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama panggung; detail biografi perlu diverifikasi."}, {"name": "Momo Imai", "birth": "Belum terverifikasi", "debut": "Belum terverifikasi", "bio": "Nama cukup umum; identitas artis yang dimaksud perlu dipastikan."}];
+const grid=document.getElementById('grid');
+function render(list){
+ grid.innerHTML='';
+ list.forEach((a)=>{
+  const card=document.createElement('article');card.className='card';
+  const no=document.createElement('div');no.className='number';no.textContent='PROFIL '+(artists.indexOf(a)+1);
+  const h=document.createElement('h2');h.textContent=a.name;
+  card.append(no,h);
+  [['Nama panggung',a.name],['Tanggal lahir',a.birth],['Tahun debut',a.debut],['Negara','Jepang'],['Biodata singkat',a.bio]].forEach(([k,v])=>{
+   const p=document.createElement('p');const s=document.createElement('span');s.className='key';s.textContent=k+': ';p.append(s,document.createTextNode(v));card.append(p);
+  });
+  grid.append(card);
+ });
 }
-
-search.addEventListener("input", function() {
-    const keyword = this.value.toLowerCase();
-
-    const filtered = artists.filter(name =>
-        name.toLowerCase().includes(keyword)
-    );
-
-    renderArtists(filtered);
+render(artists);
+document.getElementById('search').addEventListener('input',e=>{
+ const q=e.target.value.toLowerCase();render(artists.filter(a=>a.name.toLowerCase().includes(q)));
 });
-
-renderArtists(artists);
 </script>
-
 </body>
 </html>
